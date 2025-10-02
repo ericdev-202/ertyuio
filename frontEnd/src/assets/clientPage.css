@@ -1,0 +1,75 @@
+/* Responsive table and read more styling */
+
+.table-container {
+    overflow-x: auto;
+    width: 100%;
+}
+
+.responsive-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.responsive-table th,
+.responsive-table td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+.responsive-table th {
+    background-color: #f2f2f2;
+    font-weight: bold;
+}
+
+.read-more-btn {
+    padding: 4px 10px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.read-more-btn:hover {
+    background-color: #0056b3;
+}
+
+.hide-mobile {
+    display: table-cell;
+}
+
+@media screen and (max-width: 768px) {
+    .hide-mobile {
+        display: none;
+    }
+
+    .responsive-table {
+        font-size: 12px;
+    }
+
+    .read-more-btn {
+        font-size: 11px;
+    }
+
+    .extra-row td {
+        background-color: #fafafa;
+        font-size: 13px;
+    }
+}
+.extra-files p {
+    margin: 8px 0;
+    font-size: 14px;
+}
+
+.extra-files a {
+    color: #007bff;
+    text-decoration: underline;
+    margin-left: 5px;
+}
+
+.extra-files a:hover {
+    color: #0056b3;
+}

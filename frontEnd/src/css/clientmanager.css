@@ -1,0 +1,37 @@
+.client-manager {
+    display: flex;
+    gap: 5rem;
+    padding: 2rem;
+    align-items: flex-start;
+}
+
+.form-section {
+    flex: 1;
+    max-width: 300px;
+}
+
+.form-section form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.form-section input, .form-section button {
+    padding: 0.5rem;
+    font-size: 1rem;
+}
+
+.table-section {
+    flex: 2;
+}
+
+.table-section table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table-section th, .table-section td {
+    padding: 0.75rem;
+    border: 1px solid #ccc;
+    text-align: left;
+}
